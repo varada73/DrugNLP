@@ -1,0 +1,8 @@
+torch
+transformers
+nltk
+scipy
+numpy
+fastapi
+uvicorn
+streamlit
